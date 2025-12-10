@@ -78,28 +78,28 @@ _Formulaire d’inscription_
 
 ### Tableau de bord & navigation
 - Accès rapide à Fruit Lens, Chatbot, Profil et Paramètres depuis la grille ou le drawer.
-![Dashboard principal](capture/Dashboard 1.png)  
+![Dashboard principal](capture/Dashboard_1.png)  
 _Tableau de bord_
 
-![Dashboard alternatif](capture/Dashboard 2.png)  
+![Dashboard alternatif](capture/Dashboard_2.png)  
 _Variations visuelles_
 
 ### Profil & Thème
 - Ouvrir « Profile » pour choisir avatar ou badge (couleur, police, gras/italique, lettres).  
 - Ouvrir « Settings » → « Theme Style » pour modifier primary/background/buttons/icons, ou « Dark Theme » pour le mode sombre.
-![Profil – avatar](capture/Profile 1.png)  
+![Profil – avatar](capture/Profile_1.png)  
 _Profil avec avatar_
 
-![Profil – badge](capture/Profile 2.png)  
+![Profil – badge](capture/Profile_2.png)  
 _Profil en mode badge_
 
-![Paramètres thème 1](capture/Setting 1.png)  
+![Paramètres thème 1](capture/Setting_1.png)  
 _Onglets de couleurs_
 
-![Paramètres thème 2](capture/Setting 2.png)  
+![Paramètres thème 2](capture/Setting_2.png)  
 _Choix des couleurs_
 
-![Paramètres thème 3](capture/Setting 3.png)  
+![Paramètres thème 3](capture/Setting_3.png)  
 _Mode sombre_
 
 ### Fruit Lens
